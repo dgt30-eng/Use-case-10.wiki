@@ -37,7 +37,9 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Publication methods](publicacion/Metodos)
 
-**Note:** *Some publication methods for obtaining information may also be used by consumers.*
+- Información relativa al detalles de las tablas maestras:
+
+> [Tablas maestras](publicacion/Tablas-Maestras)**Note:** *Some publication methods for obtaining information may also be used by consumers.*
 
 ## Suscription
 
