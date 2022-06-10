@@ -68,7 +68,9 @@ The events are published in the topic in JSON format. Here you can see an exampl
         ]
     },
     "properties": {
-        "objectid_1": 1,
+        "idEvento": 1,
+        "idEtapa": 123,
+        "objectid_1": 123123,
         "objectid": 63993,
         "ddtram_cod": 58651,
         "ddcar_codi": "58312",
@@ -89,9 +91,6 @@ The events are published in the topic in JSON format. Here you can see an exampl
         "pkinigis": 0,
         "pkfingis": 14520,
         "shape_leng": 29189.174671589997,
-        "shape_length": 0.046871310877717093,
-        "hora_inicio_paso": "15:30:00",
-        "hora_fin_paso": "21:00:00",
         "pk_inicio_tram_etp": 0.20000000000000001,
         "pk_fin_tram_etp": 4.75,
         "tipo_vialidad": "Carretera normalizada",
