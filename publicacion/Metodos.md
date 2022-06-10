@@ -78,8 +78,8 @@ Information about the ***endpoint***:
     }
   }
   ```
-  
-  **(*)= Required field**
+
+  **\* = Required field**
   
   · **(*)actionId** (string): Unique identifier of the event
   
