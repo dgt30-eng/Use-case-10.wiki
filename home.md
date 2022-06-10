@@ -146,25 +146,25 @@ Description of the fields for the use case of "Eventos deportivos" through the D
 
 - **eventoId** (integer):Sporting event identifier.
 
-- **etapaId** (integer): Identificador de la etapa que pertenece a un evento deportivo único definido por el campo _**idEvento**_.
+- **etapaId** (integer): Identifier of the stage that belongs to a unique sporting event defined by the field _**idEvento**_.
 
-- **objectid_1** (integer): Identificador del tramo que pertenece a una etapa única definida por el campo _**etapaId**_.
+- **objectid_1** (integer): Identifier of the section that belongs to a single stage defined by the _**etapaId**_ field.
   
-- **(*) objectid**(integer): Identificador del objeto según GIS.
+- **(*) objectid**(integer): Object identifier according to GIS.
 
-- **ddtram_cod**(int): Identificador oficial del tramo en BDC (Base de Datos de Carreteras)
+- **ddtram_cod**(integer): Official identifier of the section in BDC (Base de Datos de Carreteras / Road Database)
 
-- **ddcar_codi**(string): Identificador de la carretera en BDC (Base de Datos de Carreteras)
+- **ddcar_codi**(string): Road identifier in BDC (Base de Datos de Carreteras / Road Database)
+ 
+- **ddcar_deno**(string): Road name in BDC (Base de Datos de Carreteras / Road Database)
 
-- **ddcar_deno**(string): Denominación de carretera en BDC (Base de Datos de Carreteras)
+- **ddtram_den**(string): Name of the section in BDC (Base de Datos de Carreteras / Road Database)
 
-- **ddtram_den**(string): Denominación del tramo en base de datos de carreteras
+- **ddtram_tip**(string):Typology of the owner of the section in BDC (Base de Datos de Carreteras / Road Database)
 
-- **ddtram_tip**(string):Tipología del titular del tramo en bases de datos de carreteras
+- **ddtram_tit**(string): Name of the owner of the section in BDC (Base de Datos de Carreteras / Road Database)
 
-- **ddtram_tit**(string): Nombre del titular del tramo en bases de datos de carreteras
-
-- **ddtram_t_1**(string):Tipología del tramo en base de datos de carreteras
+- **ddtram_t_1**(string):Typology of the section in BDC (Base de Datos de Carreteras / Road Database)
 
 - **(*) ddtram_lon**(integer):Longitud total del tramo en base de datos de carreteras
 
