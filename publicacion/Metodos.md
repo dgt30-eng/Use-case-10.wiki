@@ -32,7 +32,7 @@ Information about the ***endpoint***:
 }
 ```
   
-  **\* = Campo requerido**
+  **\* = Required field**
   
   - **(*) actionId** (text): unique identifier of the event.
   
