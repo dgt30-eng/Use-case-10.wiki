@@ -24,7 +24,7 @@ Information about the ***endpoint***:
     "actionId": "CLI_235",
     "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
     "beaconTypeId": 1,
-    "timestamp": "2021-03-15T13:34:00.000Z",
+    "timestamp": "2022-03-15T13:34:00.000Z",
     "lon" : "-7.009654361999935",
     "lat" : "38.52736428400004",
     "hdop" : 5,
@@ -71,7 +71,7 @@ Information about the ***endpoint***:
     "actionId": "CLI_235",
     "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
     "beaconTypeId": 4,
-    "timestamp": "2021-03-15T13:34:00.000Z",
+    "timestamp": "2022-03-15T13:34:00.000Z",
     "lon" : "-7.009654361999935",
     "lat" : "38.52736428400004",
     "hdop" : 5,
@@ -114,10 +114,10 @@ The cones are used to cut the different roads that are on the perimeter of the s
   
   ```json
   {
-   "actionId": "{{$guid}}",
+   "actionId": "CLI_236",
    "beaconId": "862506044003724",
    "beaconTypeId": 4,
-   "timestamp": "{{$isoTimestamp}}",
+   "timestamp": "2021-03-15T13:34:00.000Z",
    "lat": 41.456123,
    "lon": 1.928123,
    "vehicleTypeId": 0,
