@@ -39,7 +39,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - Información relativa al detalles de las tablas maestras:
 
-> [Master Tables](publicacion/Tablas-Maestras)
+> [Master Tables](Tablas-Maestras)
 
 ## Suscription
 
