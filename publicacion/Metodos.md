@@ -31,10 +31,10 @@ Information about the ***endpoint***:
     "speed": 50
 }
 ```
- 
-    **\* = Required field**
   
-   - **(*) actionId** (text): unique identifier of the event.
+  **\* = Campo requerido**
+  
+  - **(*) actionId** (text): unique identifier of the event.
   
   - **(*) beaconId** (text): unique identifier of the beacon (for example, the MAC).
   
