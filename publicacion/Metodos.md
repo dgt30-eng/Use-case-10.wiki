@@ -103,7 +103,12 @@ The event is the main part of this data ingestion API. With this event you can u
 
 **Note**: If it only contains the beaconStart field it corresponds to static information, if it contains the beaconStart field and beaconEnd it corresponds to dynamic information.
 
-#### Publication of the location of a cone
+## Methods required for the integration of connected cones
+
+
+### Publication of the location of a cone
+
+The cones are used to cut the different roads that are on the perimeter of the sports event. The cone will send its positioning every certain period of time. Once the cone is deactivated, it means that the road has been cleared and circulation can be restored on it.
 
 - Method: POST
 
