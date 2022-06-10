@@ -4,6 +4,6 @@
 
 - [Publication methods](publicacion/Metodos)
 
-. [Master Tables](tablas-maestras)
+- [Master Tables](tablas-maestras)
 
 [FAQ](publicacion/FAQ)
