@@ -37,7 +37,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Publication methods](publicacion/Metodos)
 
-- Información relativa al detalles de las tablas maestras:
+- Information regarding the details of the master tables:
 
 > [Master Tables](Tablas-Maestras)
 
