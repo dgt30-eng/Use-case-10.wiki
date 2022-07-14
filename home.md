@@ -209,7 +209,7 @@ See more information and a connection example [here](https://gitlab.cs.cmobility
 
 ## Errors
 
-As stated above, all HTTP responses other than **200 – OK** can be considered **invalid**.nevertheless, certain API methods can reply with code **202 - ACCEPTED** along with a description indicating  the reason for acceptance.Regardless of whether the message code is 202 or an error code, the format of the error response is like the following example:
+As stated above, all HTTP responses other than **200 – OK** can be considered **invalid**. Nevertheless, certain API methods can reply with code **202 - ACCEPTED** along with a description indicating  the reason for acceptance. Regardless of whether the message code is 202 or an error code, the format of the error response is like the following example:
 
 ```json
 {
