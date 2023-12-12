@@ -138,7 +138,7 @@ The cones are used to cut the different roads that are on the perimeter of the s
 
 · **(*)beaconTypeId** (integer): Beacon type identifier. The only possible value is /beaconTypes. 4=Unique
 
-· **(*)timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC.
+· **(*)timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 15 seconds old with respect to UTC time and it can not be a future timestamp. The date must end with the character 'Z' that marks that it is in UTC.
 
 · **(*)lat** (decimal number): WGS 84 type coordinate latitude where the event was generated
 
