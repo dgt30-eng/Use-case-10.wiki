@@ -26,7 +26,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - General details for making a request:
 
-> [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general)
 
 - Information regarding the specific methods of the use case:
 
