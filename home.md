@@ -38,7 +38,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 ## Suscription
 
-This use case also has a data subscription (reception) service by companies that so wish through the MQTT protocol. This use case is only for the follow-up services of the sporting events, ~~if you want to subscribe to the information on cone events (road closures) it must be done through the Bandeja de Salida interface that can be found in [Use case 4. Virtual message board]~~(https://gitlab.cs.cmobility30.es/dgt3.0_eng/use-case-4).~~ Details of this can be found below:
+This use case also has a data subscription (reception) service by companies that so wish through the MQTT protocol. This use case is only for the follow-up services of the sporting events, ~~if you want to subscribe to the information on cone events (road closures) it must be done through the Bandeja de Salida interface that can be found in [Use case 4. Virtual message board](https://gitlab.cs.cmobility30.es/dgt3.0_eng/use-case-4).~~ Details of this can be found below:
 
 **MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method of transferring data to/from low-power devices.
 
