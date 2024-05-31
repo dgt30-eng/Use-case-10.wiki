@@ -26,15 +26,15 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - General details for making a request:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general)
+> [General · (cmobility30.es)](https://github.com/dgt30-eng/General/wiki)
 
 - Information regarding the specific methods of the use case:
 
-> [Publication methods](publicacion/Metodos)
+> [Publication methods](https://github.com/dgt30-eng/Use-case-10/wiki/Metodos)
 
 - Information regarding the details of the master tables:
 
-> [Master Tables](Tablas-Maestras)
+> [Master Tables](https://github.com/dgt30-eng/Use-case-10/wiki/Tablas-Maestras)
 
 ## Suscription
 
