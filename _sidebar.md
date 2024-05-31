@@ -2,8 +2,8 @@
 
 **Publication**
 
-- [Publication methods](publicacion/Metodos)
+- [Publication methods](https://github.com/dgt30-eng/Use-case-10/wiki/Metodos)
 
-- [Master Tables](tablas-maestras)
+- [Master Tables](https://github.com/dgt30-eng/Use-case-10/wiki/Tablas-Maestras)
 
 [FAQ](publicacion/FAQ)
