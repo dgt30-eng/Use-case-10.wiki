@@ -203,7 +203,7 @@ Description of the fields for the use case of "Eventos deportivos" through the D
 
    - **timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time.
 
-See more information and a connection example [here](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
+See more information and a connection example [here](https://github.com/dgt30-eng/General/wiki/MQTT).
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumption interface can be tested.*
 
