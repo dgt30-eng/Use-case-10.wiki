@@ -16,7 +16,7 @@ Below are the URLs with which each functionality is accessed:
 | Mode        | URL                                    | Description                                                                                                                           |
 | ----------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | Publication | https://pre.cmobility30.es/use-case-10 | Client integration environment endpoint for publishing (certain publishing methods will be accessible for consumption) |
-| Suscription | mqtt://mqtt.pre.cmobility30.es:8883    | Integration environment endpoint for subscription                                                                               |
+| Suscription | ssl://preproduction.cmobility30.es:8883  | Integration environment endpoint for subscription  trough MQTT                                                                             |
 
 The two functionalities are described below.
 
@@ -38,174 +38,56 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 ## Suscription
 
-This use case also has a data subscription (reception) service by companies that so wish through the MQTT protocol. This use case is only for the follow-up services of the sporting events, ~~if you want to subscribe to the information on cone events (road closures) it must be done through the Bandeja de Salida interface that can be found in [Use case 4. Virtual message board](https://gitlab.cs.cmobility30.es/dgt3.0_eng/use-case-4).~~ Details of this can be found below:
+This use case also has a subscription (receiving) data service for companies that wish to do so via the MQTT protocol. This use case is only for receiving the tracking of cones and v2 beacons.
 
-**MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method of transferring data to/from low-power devices.
+Details of the MQTT subscription for this use case 10 (Sport events) can be found below:
 
-The protocol supports a single messaging pattern, the pattern **Publication-Suscription**: each message is published in a topic to which you must subscribe to receive the information.
+MQTT (MQ Telemetry Transport) is a messaging protocol that is used as a simple and lightweight method to transfer data to/from low power devices. More information and an example connection can be found [here](https://github.com/dgt30-eng/General/wiki/MQTT).
 
-The subscription to the service of this use case must be through the topic:
+The protocol supports a single messaging pattern, each message is published in a topic to which you must subscribe to receive the information. There are two different topics, to represent cone information and v2 signals.
 
-> usecase10/events
+Subscription to the service in this use case must be via the topics:
 
-The events are published in the topic in JSON format. Here you can see an example:
+> out_usecase10_cones
+
+> out_usecase10_v2
+
+
+The events are published in the topic in JSON format. Here you can see an example for each topic:
+
+out_usecase10_cones:
 
 ```json
-[
 {
-    "type": "Feature",
-    "geometry": {
-        "type": "LineString",
-        "coordinates": [
-            [-8.103828008, 42.43725749],
-            [-8.103811299, 42.4371521],
-            [-8.103694601, 42.436921801],
-            [-8.1035701, 42.436750501],
-            [-8.103351901, 42.436613301]
-        ]
-    },
-    "properties": {
-        "idEvento": 1,
-        "idEtapa": 123,
-        "objectid_1": 123123,
-        "objectid": 63993,
-        "ddtram_cod": 58651,
-        "ddcar_codi": "58312",
-        "ddcar_deno": "De Carballiño (N-541) a Parada de Laviote (OU-0416)",
-        "ddtram_den": "De Carballiño (N-541) a Parada de Laviote (OU-0416)",
-        "ddtram_tip": "Diputación Provincial o Foral",
-        "ddtram_tit": "Excma. Diputación Provincial de Orense",
-        "ddtram_t_1": "Carretera Convencional",
-        "ddtram_lon": 14.802,
-        "pk_ini": 0,
-        "pk_fin": 14.52,
-        "idtipovian": "Convencional (Red Provincial)",
-        "ddprov_pro": "Ourense",
-        "ddcom_comu": "Galicia",
-        "color": 0,
-        "ddcar_carr": "OU-0417",
-        "ddtvia_ord": 3,
-        "pkinigis": 0,
-        "pkfingis": 14520,
-        "shape_leng": 29189.174671589997,
-        "pk_inicio_tram_etp": 0.20000000000000001,
-        "pk_fin_tram_etp": 4.75,
-        "tipo_vialidad": "Carretera normalizada",
-        "cod_vialidad": "RCL",
-        "geom": {
-            "type": "LineString",
-            "coordinates": [
-                [-8.103828007999937, 42.437257490000036],
-                [-8.103811298999972, 42.43715210000005],
-                [-8.103694600999972, 42.43692180100004],
-                [-8.093740699999955, 42.434503101000075],
-                [-8.093614100999957, 42.43436520100005],
-                [-8.092964999999936, 42.43318130100005],
-                [-8.092723598999953, 42.43292000000008],
-                [-8.092503700999941, 42.43276560100003],
-                [-8.092117499999972, 42.432682501000045],
-                [-8.091908299999943, 42.43263500100005],
-                [-8.091685299999938, 42.432479801000056],
-                [-8.091623899999945, 42.43243700100004],
-                [-8.091436199999976, 42.43236570100004],
-                [-8.091278498999941, 42.43237700100008],
-                [-8.09117729999997, 42.43242100200007],
-                [-8.090216798999961, 42.43317410100008],
-                [-8.090009298999973, 42.43326840100008],
-                [-8.089911899999947, 42.43329610100005],
-                [-8.089724899999965, 42.43332390100005],
-                [-8.088678899999934, 42.433407000000045],
-                [-8.08825509999997, 42.43336350100003],
-                [-8.088100876999931, 42.43333978700008]
-            ]
-        },
-        "tsinicio": "2022-05-07T02:00:00",
-        "tsfin": "2022-05-07T02:00:00",
-        "evento": "XXIII SUBIDA A SALETA",
-        "timestamp" : "2022-05-07T12:00:00"
-    }
+"actionId":"f58ed72f41c9f3e10dd34e62afb7bf2a92b313e1bb2f74e367de80092c854a7c",
+"timestamp":"2024-09-03T10:02:01.203Z",
+"lon":-3.68563,
+"lat":40.24298,
+"eventTypeId":2
 }
-]
 ```
-Description of the fields for the use case of "Eventos deportivos" through the DGT 3.0 platform. It publish the geometric information of the event along with its roads, pk and passing times:
 
-**(*)= Field that may not appear in the posted JSON**
+out_usecase10_v2:
 
-- **type** (string): Feature Identifier.
+```json
+{
+"actionId":"bb0bf84312ed13e30591279a6e0bc8e3ea46901161703dd2f045868e0bc71904",
+"beaconTypeId":1,
+"lon":-7.009654361999935,
+"lat":38.52736428400004,
+"timestamp":"2024-09-03T10:25:26.932Z",
+"speed":50.0
+}
+```
 
-- **geometry**: Collection of coordinates that represent the result of tracking a sports event. This collection of coordinates will be contained in the collection represented by the _geom_ field of this same JSON document. Of the collection of tracking coordinates that is published, the first in the list corresponds to the location of the trailing car, while the last in the list corresponds to the leading car.
-  
-  - **type**(string): Geometry type identifier.
-  
-  - **coordinates**: Routemeter Coordinate Collection.
+Description of the fields for the use case of "Eventos deportivos" through the DGT 3.0 platform.
 
-- **properties**: Schema properties for the publication of sporting events.
-
-   - **eventoId** (integer):Sporting event identifier.
-
-   - **etapaId** (integer): Identifier of the stage that belongs to a unique sporting event defined by the field _**idEvento**_.
-
-   - **objectid_1** (integer): Identifier of the section that belongs to a single stage defined by the _**etapaId**_ field.
-  
-   - **(*) objectid**(integer): Object identifier according to GIS.
-
-   - **ddtram_cod**(integer): Official identifier of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddcar_codi**(string): Road identifier in BDC (Base de Datos de Carreteras / Road Database).
- 
-   - **ddcar_deno**(string): Road name in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddtram_den**(string): Name of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddtram_tip**(string):Typology of the owner of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddtram_tit**(string): Name of the owner of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddtram_t_1**(string):Typology of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **(*) ddtram_lon**(integer):Total length of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **pk_ini**(string): Kilometer starting point of the section and official section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **pk_fin**(string): Kilometer point of end of the section and official of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **(*) dtipovian**(string):Road typology in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **ddprov_pro**(string): Province of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **(*) ddcom_comu**(string): Autonomous community of the section in BDC (Base de Datos de Carreteras / Road Database).
-
-   - **(*) color**(string): Road color according to GIS for mapamovilidad.es
-
-   - **(*) pkinigis**(integer):Starting kilometer point of the section according to the GIS.
-
-   - **(*) pkfingis**(integer): Kilometric point of end of the section according to GIS.
-
-   - **(*) shape_leng**(numeric): Length of the shape according to coordinates.
-
-   - **ddcar_carr**(string): Official highway nomenclature in BDC (Base de Datos de Carreteras / Road Database). 
-
-   - **pk_inicio_tram_etp**(integer): Kilometric starting point of occupation of the stage section.
-
-   - **pk_fin_tram_etp**(integer): Kilometric point of end of occupation of the stage section.
-
-   - **tipo_vialidad**(string): Description of the road by which the section is affected.
-
-   - **cod_vialidad**(string): Identification code of the road by which the section is affected.
-
-   - **geom**(string): Collection of coordinates that represent the total route of the segment being tracked. From the collection of coordinates that is published, the first in the list corresponds to the location where the event starts, while the last in the list corresponds to the location where the event ends.
-
-   - **tsinicio**(ZonedDateTime): Event start date. 
-
-   - **tsfin**(ZonedDateTime): Event end date.
-
-   - **evento** (Integer): Name of the event resolved in DGT.
-
-   - **timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time.
-
-See more information and a connection example [here](https://github.com/dgt30-eng/General/wiki/MQTT).
-
-**Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumption interface can be tested.*
+- **actionId** (Text): Unique identifier of an event.
+- **beaconTypeId** (Integer number): Beacon type.
+- **lon** (Decimal number): longitude of WGS 84 type coordinates where the event has been generated.
+- **lat** (Decimal number): latitude of WGS 84 type coordinates where the event has been generated.
+- **timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time.
+- **speed** (Decimal number): Speed at which a v2 device moves.
 
 ## Errors
 
