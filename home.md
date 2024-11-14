@@ -16,7 +16,7 @@ Below are the URLs with which each functionality is accessed:
 | Mode        | URL                                    | Description                                                                                                                           |
 | ----------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | Publication | https://pre.cmobility30.es/use-case-10 | Client integration environment endpoint for publishing (certain publishing methods will be accessible for consumption) |
-| Suscription | ssl://preproduction.cmobility30.es:8883  | Integration environment endpoint for subscription  trough MQTT                                                                             |
+| Suscription | ssl://production.cmobility30.es:8883  | Endpoint for subscription trough MQTT                                                                             |
 
 The two functionalities are described below.
 
